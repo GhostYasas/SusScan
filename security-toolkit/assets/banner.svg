@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" font-family="Consolas, Menlo, monospace">
+<style>@keyframes cmd{0%,4.0%{opacity:0}6.0%,95%{opacity:1}100%{opacity:0}} .cmd{animation:cmd 10.0s infinite}@keyframes f1{0%,30.0%{opacity:0}32.0%,95%{opacity:1}100%{opacity:0}} .f1{animation:f1 10.0s infinite}@keyframes f2{0%,38.0%{opacity:0}40.0%,95%{opacity:1}100%{opacity:0}} .f2{animation:f2 10.0s infinite}@keyframes f3{0%,46.0%{opacity:0}48.0%,95%{opacity:1}100%{opacity:0}} .f3{animation:f3 10.0s infinite}@keyframes v{0%,60.0%{opacity:0}62.0%,95%{opacity:1}100%{opacity:0}} .v{animation:v 10.0s infinite}@keyframes bar{0%,12%{width:0}30%,95%{width:820px}100%{width:0}} .bar{animation:bar 10.0s infinite}@keyframes blink{50%{opacity:0}} .cur{animation:blink 1s step-end infinite} text{white-space:pre} @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="390" rx="14" fill="#0d1117" stroke="#30363d"/>
+<circle cx="28" cy="24" r="7" fill="#ff5f56"/><circle cx="52" cy="24" r="7" fill="#ffbd2e"/><circle cx="76" cy="24" r="7" fill="#27c93f"/>
+<text x="450" y="82" fill="#ffffff" font-size="36" text-anchor="middle" font-weight="bold">WOULD YOU CLICK THIS?</text>
+<text x="450" y="112" fill="#58a6ff" font-size="16" text-anchor="middle">SECURITY TOOLKIT · live link autopsy</text>
+<g class="cmd"><text x="40" y="150" fill="#e6edf3" font-size="16" ><tspan fill="#3fb950">$</tspan> python main.py url http://paypa1-security.com@192.168.10.5:4444/login</text></g>
+<rect x="40" y="180" width="820" height="10" rx="5" fill="#21262d"/>
+<rect class="bar" x="40" y="180" width="820" height="10" rx="5" fill="#3fb950"/>
+<g class="f1"><text x="40" y="232" fill="#ff7b72" font-size="17" >✖ HIGH    raw IP address instead of a domain</text></g><g class="f2"><text x="40" y="262" fill="#ff7b72" font-size="17" >✖ HIGH    the '@' trick hides the real destination</text></g><g class="f3"><text x="40" y="292" fill="#d29922" font-size="17" >▲ MEDIUM  non-standard port 4444</text></g><g class="v"><rect x="40" y="315" width="820" height="44" rx="8" fill="#3d1014" stroke="#f85149"/><text x="450" y="344" fill="#ffa198" font-size="20" text-anchor="middle" font-weight="bold">HIGH RISK · 84/100 · DO NOT CLICK</text></g>
+<rect class="cur" x="40" y="368" width="10" height="14" fill="#3fb950"/>
+</svg>
