@@ -1,5 +1,7 @@
 # SusScan
-Finds the phishing hook before you bite
+<div align="center">
+  <img src="assets/preview.png" width="90%" alt="SusScan terminal preview">
+</div>
 <div align="center">
 
 <img src="assets/banner.svg" alt="Animated scan of a phishing link, rated high risk, 84 out of 100" width="100%">
