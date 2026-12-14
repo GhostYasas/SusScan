@@ -52,7 +52,7 @@ python main.py url http://paypal.com.account-check.net/signin
 | 📋 | Pasted email analysis | `paste` | What about this text I copied or forwarded? |
 | 🔗 | URL check | `url` | Is this link from a message, DM or QR code safe to trust? |
 | 🔑 | Secrets scanner | `scan` | Am I about to commit a password or API key? |
-
+</div>
 ## 🚀 Quick start
 
 ```bash
